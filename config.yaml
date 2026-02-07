@@ -1,0 +1,31 @@
+# Map Displaecment Configuration
+
+# Feature type definitions
+feature_types:
+  highway:
+    priority: 1
+    display_width: 5.0
+  road:
+    priority: 2
+    display_width: 3.0
+  river:
+    priority: 3
+    display_width: 4.0
+
+# Displacement algoirthm settings
+displacement:
+  min_clearance: 2.0        # Minimum separation between features (pt)
+  max_iterations: 100       # Maximum displacement iterations
+  max_displacement: 50.0    # Maximum total displacement per feature (pt)
+  
+  # Force-based settings
+  repulsion_strength: 1.5   # How strongly features repel each other
+  damping: 0.8              # Velocity damping per iteration (0-1)
+  convergence_threshold: 0.1 # Stop when max force below this
+
+# Visualization settings
+visualization:
+  dpi: 150
+  figsize: [14, 7]
+  animation_frames: 20
+  animation_duration: 100   # ms per frame
